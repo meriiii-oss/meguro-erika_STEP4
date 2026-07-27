@@ -18,7 +18,7 @@
         $faq = $_POST['faq'];
         $gender = $_POST['gender'];
 
-        //性別変換
+        //性別の変換
         if ($gender === 'male') {
             $gender = '男性';
         } elseif ($gender === 'female') {
